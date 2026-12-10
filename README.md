@@ -1,4 +1,4 @@
-### Signal Coverage Maps Using Measurements and Machine Learning
+# Signal Coverage Maps Using Measurements and Machine Learning
 ## Motivation
 
 New 5G and IoT systems are driving the deployment of dense small cell networks and leading the way to the smart cities of tomorrow. Companies need to use signal coverage maps to optimize and validate their networks but collecting signal measurements to generate those maps is an expensive process. To reduce cost there is a need to apply prediction models to generate coverage maps from limited, sparse measurement data.
